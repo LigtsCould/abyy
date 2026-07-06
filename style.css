@@ -1,0 +1,55 @@
+body{
+    
+    background: beige;
+
+}
+
+
+.aby_caja{
+    
+    flex-direction: column;
+    border: 4px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:660px;
+    height: 650px;
+    background: rgb(170, 42, 255);
+    border-color: crimson;
+    margin: auto;
+    
+
+
+}
+
+.aby_info{
+
+    font-size: 25px;
+     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: white;
+
+}
+
+.aby_descripcion{
+
+    font-size: 30px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: white;
+
+}
+
+img{
+
+    width: 27%;
+    border:1px solid black;
+
+}
+
+img:hover{
+
+    width: 40%;
+
+}
+
